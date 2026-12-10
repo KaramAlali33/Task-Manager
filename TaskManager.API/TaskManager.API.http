@@ -1,0 +1,19 @@
+@TaskManager.API_HostAddress = http://localhost:5226
+
+GET {{TaskManager.API_HostAddress}}/api/tasks
+Accept: application/json
+
+###
+
+POST {{TaskManager.API_HostAddress}}/api/tasks
+Content-Type: application/json
+
+{
+  "title": "Sample Task",
+  "description": "Created from TaskManager.API.http",
+  "dueDate": "2026-12-10",
+  "priority": "Medium",
+  "status": "Pending"
+}
+
+###
